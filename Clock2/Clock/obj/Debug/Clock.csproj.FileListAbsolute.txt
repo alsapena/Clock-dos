@@ -1,0 +1,17 @@
+C:\Users\papir\Documents\SharpDevelop Projects\Clock\Clock\bin\Debug\Clock.exe.config
+C:\Users\papir\Documents\SharpDevelop Projects\Clock\Clock\bin\Debug\Clock.exe
+C:\Users\papir\Documents\SharpDevelop Projects\Clock\Clock\bin\Debug\Clock.pdb
+C:\Users\papir\Documents\SharpDevelop Projects\Clock\Clock\obj\Debug\Clock.csprojResolveAssemblyReference.cache
+C:\Users\papir\Documents\SharpDevelop Projects\Clock\Clock\obj\Debug\Clock.MainForm.resources
+C:\Users\papir\Documents\SharpDevelop Projects\Clock\Clock\obj\Debug\Clock.csproj.GenerateResource.Cache
+C:\Users\papir\Documents\SharpDevelop Projects\Clock\Clock\obj\Debug\Clock.exe
+C:\Users\papir\Documents\SharpDevelop Projects\Clock\Clock\obj\Debug\Clock.pdb
+E:\Saves\memo 24-01-25\SharpDevelop Projects\Clock2\Clock\bin\Debug\Clock.exe.config
+E:\Saves\memo 24-01-25\SharpDevelop Projects\Clock2\Clock\bin\Debug\Clock.exe
+E:\Saves\memo 24-01-25\SharpDevelop Projects\Clock2\Clock\bin\Debug\Clock.pdb
+E:\Saves\memo 24-01-25\SharpDevelop Projects\Clock2\Clock\obj\Debug\Clock.csprojResolveAssemblyReference.cache
+E:\Saves\memo 24-01-25\SharpDevelop Projects\Clock2\Clock\obj\Debug\Clock.MainForm.resources
+E:\Saves\memo 24-01-25\SharpDevelop Projects\Clock2\Clock\obj\Debug\Clock.Properties.Resource.resources
+E:\Saves\memo 24-01-25\SharpDevelop Projects\Clock2\Clock\obj\Debug\Clock.csproj.GenerateResource.Cache
+E:\Saves\memo 24-01-25\SharpDevelop Projects\Clock2\Clock\obj\Debug\Clock.exe
+E:\Saves\memo 24-01-25\SharpDevelop Projects\Clock2\Clock\obj\Debug\Clock.pdb
